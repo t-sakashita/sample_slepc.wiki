@@ -61,3 +61,14 @@
 - ビルド、テスト（単体、結合、全体）の自動化
  - Jenkinsと連携した自動実行。
  - テストが通らなければ、masterブランチにマージしない。バグの混入を防ぐため。
+
+### 購入したい書籍
+**Fortran**
+* Clerman, Norman S. and Spector, Walter (2012). Modern Fortran: Style and Usage. Cambridge University Press.
+* Markus, Arjen (2012). Modern Fortran in Practice. Cambridge University Press.
+* Kernighan, Brian W. and Pike, Rob (1999). The Practice of Programming. Addison-Wesley.
+* Oliveira, Suely and Stewart, David (2006). Writing Scientific Software: A Guide to Good Style. Cambridge University Press.
+* Rouson, D., J. Xia, and X. Xu (2011), Scientific Software Design: The Object-Oriented Way. Cambridge University Press.
+
+**MPI**
+Snir, Marc and Gropp, William (1998) MPI: The Complete Reference (2-volume set). The MIT Press.
