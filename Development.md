@@ -70,4 +70,4 @@
 * Rouson, D., J. Xia, and X. Xu (2011), Scientific Software Design: The Object-Oriented Way. Cambridge University Press.
 
 **MPI**
-Snir, Marc and Gropp, William (1998) MPI: The Complete Reference (2-volume set). The MIT Press.
+* Snir, Marc and Gropp, William (1998) MPI: The Complete Reference (2-volume set). The MIT Press.
